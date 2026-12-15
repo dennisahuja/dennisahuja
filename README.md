@@ -18,6 +18,7 @@ A hands-on, tested lab of small modules. Each one answers a real production ques
 running ML/LLM systems.
 
 <!-- LAB:START -->
+- **02 · [token-rate-limiter](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/02-token-rate-limiter)**: How do you rate-limit an LLM gateway by tokens per minute, per tenant, fairly?
 - **01 · [llm-memory-estimator](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/01-llm-memory-estimator)**: Will this model fit on this GPU, and how many concurrent sequences can it serve?
 <!-- LAB:END -->
 
