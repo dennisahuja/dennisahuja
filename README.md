@@ -18,12 +18,12 @@ A hands-on, tested lab of small modules. Each one answers a real production ques
 running ML/LLM systems.
 
 <!-- LAB:START -->
+- **08 · [llm-eval-gate](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/08-llm-eval-gate)**: How do you block a model/prompt release in CI when a golden-set eval regresses?
 - **07 · [continuous-batching-sim](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/07-continuous-batching-sim)**: How do batch size and scheduling policy trade throughput for latency?
 - **06 · [semantic-cache](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/06-semantic-cache)**: When can a cached LLM answer be reused for a similar prompt, and what is the hit-rate/quality trade-off?
 - **05 · [slo-burn-rate](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/05-slo-burn-rate)**: How do you alert on an inference SLO with multi-window, multi-burn-rate rules?
 - **04 · [drift-detector](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/04-drift-detector)**: Has the input or prediction distribution shifted (PSI, KS test), exposed as Prometheus metrics?
-- **03 · [inference-load-tester](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/03-inference-load-tester)**: What are TTFT, TPOT and p99 latency under load for an OpenAI-compatible endpoint?
-- …and 2 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
+- …and 3 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
 <!-- LAB:END -->
 
 #### 🛠️ Stack
