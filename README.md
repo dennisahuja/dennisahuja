@@ -18,12 +18,12 @@ A hands-on, tested lab of small modules. Each one answers a real production ques
 running ML/LLM systems.
 
 <!-- LAB:START -->
+- **11 · [model-registry](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/11-model-registry)**: Versioning, stage promotion and lineage for model artifacts (SQLite-backed)
 - **10 · [cost-per-million-tokens](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/10-cost-per-million-tokens)**: Self-hosted vs API: what does 1M tokens really cost at a given utilization?
 - **09 · [vllm-on-k8s](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/09-vllm-on-k8s)**: Production manifests for vLLM on Kubernetes: GPU scheduling, probes, KEDA autoscaling (and why not on queue depth alone)
 - **08 · [llm-eval-gate](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/08-llm-eval-gate)**: How do you block a model/prompt release in CI when a golden-set eval regresses?
 - **07 · [continuous-batching-sim](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/07-continuous-batching-sim)**: How do batch size and scheduling policy trade throughput for latency?
-- **06 · [semantic-cache](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/06-semantic-cache)**: When can a cached LLM answer be reused for a similar prompt, and what is the hit-rate/quality trade-off?
-- …and 5 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
+- …and 6 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
 <!-- LAB:END -->
 
 #### 🛠️ Stack
