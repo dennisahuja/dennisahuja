@@ -18,12 +18,12 @@ A hands-on, tested lab of small modules. Each one answers a real production ques
 running ML/LLM systems.
 
 <!-- LAB:START -->
+- **15 · [pii-redaction-middleware](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/15-pii-redaction-middleware)**: Redact PII from prompts and completions before they reach logs or vendors
 - **14 · [otel-genai-tracing](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/14-otel-genai-tracing)**: Trace LLM calls with OpenTelemetry GenAI semantic conventions
 - **13 · [dcgm-gpu-report](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/13-dcgm-gpu-report)**: Turn DCGM exporter metrics into a GPU utilization and waste report
 - **12 · [canary-router](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/12-canary-router)**: Shadow/canary routing between model versions with a statistical promote/rollback decision
 - **11 · [model-registry](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/11-model-registry)**: Versioning, stage promotion and lineage for model artifacts (SQLite-backed)
-- **10 · [cost-per-million-tokens](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/10-cost-per-million-tokens)**: Self-hosted vs API: what does 1M tokens really cost at a given utilization?
-- …and 9 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
+- …and 10 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
 <!-- LAB:END -->
 
 #### 🛠️ Stack
