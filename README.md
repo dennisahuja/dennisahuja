@@ -18,12 +18,12 @@ A hands-on, tested lab of small modules. Each one answers a real production ques
 running ML/LLM systems.
 
 <!-- LAB:START -->
+- **17 · [multi-lora-planner](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/17-multi-lora-planner)**: How many LoRA adapters can be served on one base model, and at what cost?
 - **16 · [rag-retrieval-metrics](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/16-rag-retrieval-metrics)**: Measure retrieval quality: recall@k, MRR, nDCG
 - **15 · [pii-redaction-middleware](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/15-pii-redaction-middleware)**: Redact PII from prompts and completions before they reach logs or vendors
 - **14 · [otel-genai-tracing](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/14-otel-genai-tracing)**: Trace LLM calls with OpenTelemetry GenAI semantic conventions
 - **13 · [dcgm-gpu-report](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/13-dcgm-gpu-report)**: Turn DCGM exporter metrics into a GPU utilization and waste report
-- **12 · [canary-router](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/12-canary-router)**: Shadow/canary routing between model versions with a statistical promote/rollback decision
-- …and 11 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
+- …and 12 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
 <!-- LAB:END -->
 
 #### 🛠️ Stack
