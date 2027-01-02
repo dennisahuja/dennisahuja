@@ -18,12 +18,12 @@ A hands-on, tested lab of small modules. Each one answers a real production ques
 running ML/LLM systems.
 
 <!-- LAB:START -->
+- **19 · [feature-store-mini](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/19-feature-store-mini)**: Point-in-time-correct joins between an offline and an online store
 - **18 · [gpu-binpacking-sim](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/18-gpu-binpacking-sim)**: Scheduling inference pods onto GPUs: whole-GPU vs MIG vs time-slicing
 - **17 · [multi-lora-planner](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/17-multi-lora-planner)**: How many LoRA adapters can be served on one base model, and at what cost?
 - **16 · [rag-retrieval-metrics](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/16-rag-retrieval-metrics)**: Measure retrieval quality: recall@k, MRR, nDCG
 - **15 · [pii-redaction-middleware](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/15-pii-redaction-middleware)**: Redact PII from prompts and completions before they reach logs or vendors
-- **14 · [otel-genai-tracing](https://github.com/dennisahuja/ai-infra-lab/tree/main/modules/14-otel-genai-tracing)**: Trace LLM calls with OpenTelemetry GenAI semantic conventions
-- …and 13 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
+- …and 14 more in the [repo](https://github.com/dennisahuja/ai-infra-lab)
 <!-- LAB:END -->
 
 #### 🛠️ Stack
